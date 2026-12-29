@@ -1,0 +1,10 @@
+name: ara5960
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fish Farming & Ponds Planner — Fish pond planner for the property (ARA 5960, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5960:
+    main: src/main.cr
